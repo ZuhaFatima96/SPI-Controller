@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1090" height="505" viewBox="0 60 1090 505" font-family="Liberation Sans, Arial, sans-serif">
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#333333"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="570" fill="#ffffff"/>
+
+  <!-- reset entry -->
+  <circle cx="44" cy="300" r="7" fill="#333333"/>
+  <line x1="52" y1="300" x2="144" y2="300" stroke="#333333" stroke-width="2" marker-end="url(#ah)"/>
+  <text x="98" y="288" text-anchor="middle" font-size="15" font-weight="bold" fill="#222222">rst_n = 0</text>
+  <text x="98" y="320" text-anchor="middle" font-size="12.5" fill="#555555">(from any state)</text>
+
+  <!-- states -->
+  <circle cx="220" cy="300" r="72" fill="#E6F1FB" stroke="#185FA5" stroke-width="2.5"/>
+  <text x="220" y="292" text-anchor="middle" font-size="22" font-weight="bold" fill="#0C447C">idle</text>
+  <text x="220" y="316" text-anchor="middle" font-size="14" fill="#185FA5">state = 0</text>
+  <text x="220" y="336" text-anchor="middle" font-size="14" fill="#185FA5">busy = 0</text>
+
+  <circle cx="600" cy="300" r="72" fill="#E6F1FB" stroke="#185FA5" stroke-width="2.5"/>
+  <text x="600" y="292" text-anchor="middle" font-size="22" font-weight="bold" fill="#0C447C">transfer</text>
+  <text x="600" y="316" text-anchor="middle" font-size="14" fill="#185FA5">state = 1</text>
+  <text x="600" y="336" text-anchor="middle" font-size="14" fill="#185FA5">busy = 1</text>
+
+  <circle cx="980" cy="300" r="72" fill="#E6F1FB" stroke="#185FA5" stroke-width="2.5"/>
+  <text x="980" y="292" text-anchor="middle" font-size="22" font-weight="bold" fill="#0C447C">complete</text>
+  <text x="980" y="316" text-anchor="middle" font-size="14" fill="#185FA5">state = 2</text>
+  <text x="980" y="336" text-anchor="middle" font-size="14" fill="#185FA5">busy = 1</text>
+
+  <!-- idle self-loop -->
+  <path d="M 190 235 C 160 150, 280 150, 250 235" fill="none" stroke="#333333" stroke-width="2" marker-end="url(#ah)"/>
+  <text x="220" y="98" text-anchor="middle" font-size="15" font-weight="bold" fill="#222222">start = 0</text>
+  <text x="220" y="120" text-anchor="middle" font-size="12.5" fill="#555555">sclk held at cpol,</text>
+  <text x="220" y="138" text-anchor="middle" font-size="12.5" fill="#555555">all cs_n high</text>
+
+  <!-- transfer self-loop -->
+  <path d="M 570 235 C 540 150, 660 150, 630 235" fill="none" stroke="#333333" stroke-width="2" marker-end="url(#ah)"/>
+  <text x="600" y="98" text-anchor="middle" font-size="15" font-weight="bold" fill="#222222">not the last edge</text>
+  <text x="600" y="120" text-anchor="middle" font-size="12.5" fill="#555555">every clk_div clocks: toggle sclk,</text>
+  <text x="600" y="138" text-anchor="middle" font-size="12.5" fill="#555555">then read one bit or send one bit</text>
+
+  <!-- idle -> transfer -->
+  <line x1="294" y1="300" x2="524" y2="300" stroke="#333333" stroke-width="2" marker-end="url(#ah)"/>
+  <text x="409" y="288" text-anchor="middle" font-size="15" font-weight="bold" fill="#222222">start = 1</text>
+  <text x="409" y="322" text-anchor="middle" font-size="12.5" fill="#555555">tx_shift_reg ← tx_data</text>
+  <text x="409" y="340" text-anchor="middle" font-size="12.5" fill="#555555">cs_n[slave_sel] ← 0</text>
+  <text x="409" y="358" text-anchor="middle" font-size="12.5" fill="#555555">clk_count, edge_count ← 0</text>
+
+  <!-- transfer -> complete -->
+  <line x1="674" y1="300" x2="904" y2="300" stroke="#333333" stroke-width="2" marker-end="url(#ah)"/>
+  <text x="789" y="288" text-anchor="middle" font-size="15" font-weight="bold" fill="#222222">last edge</text>
+  <text x="789" y="322" text-anchor="middle" font-size="12.5" fill="#555555">edge_count = 2·data_width − 1</text>
+
+  <!-- complete -> idle -->
+  <path d="M 961 370 C 900 520, 300 520, 239 370" fill="none" stroke="#333333" stroke-width="2" marker-end="url(#ah)"/>
+  <text x="600" y="512" text-anchor="middle" font-size="15" font-weight="bold" fill="#222222">always (next clock)</text>
+  <text x="600" y="534" text-anchor="middle" font-size="12.5" fill="#555555">rx_data ← rx_shift_reg,   all cs_n ← 1,   done = 1 for one clock</text>
+</svg>

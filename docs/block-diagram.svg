@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="860" viewBox="0 0 1400 860" font-family="Liberation Sans, Arial, sans-serif">
+  <defs>
+    <marker id="a_dark" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#444444"/></marker>
+    <marker id="a_blue" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#185FA5"/></marker>
+    <marker id="a_green" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#3B6D11"/></marker>
+    <marker id="a_purple" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#534AB7"/></marker>
+    <marker id="a_coral" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#993C1D"/></marker>
+  </defs>
+  <rect width="1400" height="860" fill="#ffffff"/>
+
+  <!-- wrapper boundary -->
+  <rect x="170" y="40" width="1060" height="780" rx="10" fill="none" stroke="#888888" stroke-width="1.5" stroke-dasharray="8 6"/>
+  <text x="1212" y="70" text-anchor="end" font-size="16" font-weight="bold" fill="#444444">spi_system (wrapper)</text>
+
+  <!-- ===================== master ===================== -->
+  <rect x="260" y="80" width="240" height="540" rx="8" fill="#F1EFE8" stroke="#444444" stroke-width="2"/>
+  <text x="380" y="330" text-anchor="middle" font-size="20" font-weight="bold" fill="#222222">spi_master</text>
+  <text x="380" y="356" text-anchor="middle" font-size="13" fill="#555555">FSM, clock divider,</text>
+  <text x="380" y="374" text-anchor="middle" font-size="13" fill="#555555">shift registers</text>
+
+  <!-- master external inputs -->
+  <g stroke="#444444" stroke-width="2" fill="none">
+    <line x1="164" y1="230" x2="258" y2="230" marker-end="url(#a_dark)"/>
+    <line x1="164" y1="270" x2="258" y2="270" marker-end="url(#a_dark)"/>
+    <line x1="164" y1="310" x2="258" y2="310" marker-end="url(#a_dark)"/>
+    <line x1="164" y1="350" x2="258" y2="350" marker-end="url(#a_dark)"/>
+    <line x1="164" y1="390" x2="258" y2="390" marker-end="url(#a_dark)"/>
+    <line x1="260" y1="470" x2="166" y2="470" marker-end="url(#a_dark)"/>
+    <line x1="260" y1="510" x2="166" y2="510" marker-end="url(#a_dark)"/>
+    <line x1="260" y1="550" x2="166" y2="550" marker-end="url(#a_dark)"/>
+  </g>
+  <g font-size="13" fill="#222222" text-anchor="end">
+    <text x="156" y="234">clk</text>
+    <text x="156" y="274">rst_n</text>
+    <text x="156" y="314">start</text>
+    <text x="156" y="354">slave_sel[1:0]</text>
+    <text x="156" y="394">master_tx_data</text>
+    <text x="156" y="474">master_rx_data</text>
+    <text x="156" y="514">busy</text>
+    <text x="156" y="554">done</text>
+  </g>
+
+  <!-- ===================== sclk (broadcast) ===================== -->
+  <g stroke="#185FA5" stroke-width="2.5" fill="none">
+    <path d="M 500 110 H 650 V 690 H 928" marker-end="url(#a_blue)"/>
+    <line x1="650" y1="240" x2="928" y2="240" marker-end="url(#a_blue)"/>
+    <line x1="650" y1="390" x2="928" y2="390" marker-end="url(#a_blue)"/>
+    <line x1="650" y1="540" x2="928" y2="540" marker-end="url(#a_blue)"/>
+  </g>
+  <g fill="#185FA5">
+    <circle cx="650" cy="240" r="5"/><circle cx="650" cy="390" r="5"/><circle cx="650" cy="540" r="5"/>
+  </g>
+  <text x="508" y="102" font-size="13" font-weight="bold" fill="#185FA5">sclk</text>
+
+  <!-- ===================== mosi (broadcast) ===================== -->
+  <g stroke="#3B6D11" stroke-width="2.5" fill="none">
+    <path d="M 500 140 H 690 V 715 H 928" marker-end="url(#a_green)"/>
+    <line x1="690" y1="265" x2="928" y2="265" marker-end="url(#a_green)"/>
+    <line x1="690" y1="415" x2="928" y2="415" marker-end="url(#a_green)"/>
+    <line x1="690" y1="565" x2="928" y2="565" marker-end="url(#a_green)"/>
+  </g>
+  <g fill="#3B6D11">
+    <circle cx="690" cy="265" r="5"/><circle cx="690" cy="415" r="5"/><circle cx="690" cy="565" r="5"/>
+  </g>
+  <text x="508" y="132" font-size="13" font-weight="bold" fill="#3B6D11">mosi</text>
+
+  <!-- ===================== cs_n[3:0] (one bit per slave) ===================== -->
+  <path d="M 500 170 H 730 V 740" fill="none" stroke="#534AB7" stroke-width="4.5"/>
+  <line x1="613" y1="179" x2="627" y2="161" stroke="#534AB7" stroke-width="2"/>
+  <text x="633" y="160" font-size="12" fill="#534AB7">4</text>
+  <g stroke="#534AB7" stroke-width="2.5" fill="none">
+    <line x1="730" y1="290" x2="928" y2="290" marker-end="url(#a_purple)"/>
+    <line x1="730" y1="440" x2="928" y2="440" marker-end="url(#a_purple)"/>
+    <line x1="730" y1="590" x2="928" y2="590" marker-end="url(#a_purple)"/>
+    <line x1="730" y1="740" x2="928" y2="740" marker-end="url(#a_purple)"/>
+  </g>
+  <g fill="#534AB7">
+    <circle cx="730" cy="290" r="5"/><circle cx="730" cy="440" r="5"/><circle cx="730" cy="590" r="5"/>
+  </g>
+  <g font-size="12" fill="#534AB7" text-anchor="end">
+    <text x="920" y="284">cs_n[0]</text>
+    <text x="920" y="434">cs_n[1]</text>
+    <text x="920" y="584">cs_n[2]</text>
+    <text x="920" y="734">cs_n[3]</text>
+  </g>
+  <text x="508" y="162" font-size="13" font-weight="bold" fill="#534AB7">cs_n[3:0]</text>
+
+  <!-- mux select comes from cs_n -->
+  <circle cx="575" cy="170" r="5.5" fill="#534AB7"/>
+  <line x1="575" y1="170" x2="575" y2="307" stroke="#534AB7" stroke-width="4.5" marker-end="url(#a_purple)"/>
+  <text x="585" y="245" font-size="12" fill="#534AB7">select</text>
+
+  <!-- ===================== miso mux ===================== -->
+  <polygon points="550,330 600,290 600,790 550,750" fill="#FAECE7" stroke="#993C1D" stroke-width="2"/>
+  <text x="575" y="545" text-anchor="middle" font-size="13" font-weight="bold" fill="#712B13">MUX</text>
+  <g font-size="11" fill="#993C1D" text-anchor="end">
+    <text x="594" y="319">0</text>
+    <text x="594" y="469">1</text>
+    <text x="594" y="619">2</text>
+    <text x="594" y="769">3</text>
+  </g>
+  <g stroke="#993C1D" stroke-width="2.5" fill="none">
+    <line x1="930" y1="315" x2="602" y2="315" marker-end="url(#a_coral)"/>
+    <line x1="930" y1="465" x2="602" y2="465" marker-end="url(#a_coral)"/>
+    <line x1="930" y1="615" x2="602" y2="615" marker-end="url(#a_coral)"/>
+    <line x1="930" y1="765" x2="602" y2="765" marker-end="url(#a_coral)"/>
+    <line x1="550" y1="540" x2="502" y2="540" marker-end="url(#a_coral)"/>
+  </g>
+  <text x="508" y="532" font-size="13" font-weight="bold" fill="#993C1D">miso</text>
+
+  <!-- ===================== slaves ===================== -->
+  <g>
+    <rect x="930" y="210" width="200" height="130" rx="8" fill="#F1EFE8" stroke="#444444" stroke-width="2"/>
+    <rect x="930" y="360" width="200" height="130" rx="8" fill="#F1EFE8" stroke="#444444" stroke-width="2"/>
+    <rect x="930" y="510" width="200" height="130" rx="8" fill="#F1EFE8" stroke="#444444" stroke-width="2"/>
+    <rect x="930" y="660" width="200" height="130" rx="8" fill="#F1EFE8" stroke="#444444" stroke-width="2"/>
+  </g>
+  <g font-size="17" font-weight="bold" fill="#222222" text-anchor="middle">
+    <text x="1065" y="270">slave0</text>
+    <text x="1065" y="420">slave1</text>
+    <text x="1065" y="570">slave2</text>
+    <text x="1065" y="720">slave3</text>
+  </g>
+  <g font-size="12.5" fill="#555555" text-anchor="middle">
+    <text x="1065" y="290">spi_slave</text>
+    <text x="1065" y="440">spi_slave</text>
+    <text x="1065" y="590">spi_slave</text>
+    <text x="1065" y="740">spi_slave</text>
+  </g>
+  <!-- pin names on the bus side -->
+  <g font-size="12" fill="#444444">
+    <text x="940" y="244">sclk</text><text x="940" y="269">mosi</text><text x="940" y="294">cs_n</text><text x="940" y="319">miso</text>
+    <text x="940" y="394">sclk</text><text x="940" y="419">mosi</text><text x="940" y="444">cs_n</text><text x="940" y="469">miso</text>
+    <text x="940" y="544">sclk</text><text x="940" y="569">mosi</text><text x="940" y="594">cs_n</text><text x="940" y="619">miso</text>
+    <text x="940" y="694">sclk</text><text x="940" y="719">mosi</text><text x="940" y="744">cs_n</text><text x="940" y="769">miso</text>
+  </g>
+
+  <!-- slave external ports -->
+  <g stroke="#444444" stroke-width="2" fill="none">
+    <line x1="1240" y1="245" x2="1132" y2="245" marker-end="url(#a_dark)"/>
+    <line x1="1130" y1="275" x2="1238" y2="275" marker-end="url(#a_dark)"/>
+    <line x1="1130" y1="305" x2="1238" y2="305" marker-end="url(#a_dark)"/>
+    <line x1="1240" y1="395" x2="1132" y2="395" marker-end="url(#a_dark)"/>
+    <line x1="1130" y1="425" x2="1238" y2="425" marker-end="url(#a_dark)"/>
+    <line x1="1130" y1="455" x2="1238" y2="455" marker-end="url(#a_dark)"/>
+    <line x1="1240" y1="545" x2="1132" y2="545" marker-end="url(#a_dark)"/>
+    <line x1="1130" y1="575" x2="1238" y2="575" marker-end="url(#a_dark)"/>
+    <line x1="1130" y1="605" x2="1238" y2="605" marker-end="url(#a_dark)"/>
+    <line x1="1240" y1="695" x2="1132" y2="695" marker-end="url(#a_dark)"/>
+    <line x1="1130" y1="725" x2="1238" y2="725" marker-end="url(#a_dark)"/>
+    <line x1="1130" y1="755" x2="1238" y2="755" marker-end="url(#a_dark)"/>
+  </g>
+  <g font-size="12.5" fill="#222222">
+    <text x="1246" y="249">slave0_tx_data</text><text x="1246" y="279">slave0_rx_data</text><text x="1246" y="309">slave0_rx_valid</text>
+    <text x="1246" y="399">slave1_tx_data</text><text x="1246" y="429">slave1_rx_data</text><text x="1246" y="459">slave1_rx_valid</text>
+    <text x="1246" y="549">slave2_tx_data</text><text x="1246" y="579">slave2_rx_data</text><text x="1246" y="609">slave2_rx_valid</text>
+    <text x="1246" y="699">slave3_tx_data</text><text x="1246" y="729">slave3_rx_data</text><text x="1246" y="759">slave3_rx_valid</text>
+  </g>
+
+  <!-- note -->
+  <text x="190" y="790" font-size="12" fill="#666666">Not drawn: rst_n also goes to all four slaves, and</text>
+  <text x="190" y="807" font-size="12" fill="#666666">sclk, mosi and cs_n are also wrapper outputs for the testbench.</text>
+</svg>

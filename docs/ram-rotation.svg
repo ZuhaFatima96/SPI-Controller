@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="462" viewBox="0 0 1100 462" font-family="Liberation Sans, Arial, sans-serif">
+<defs>
+<marker id="ah_a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#185FA5"/></marker>
+<marker id="ah_b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#534AB7"/></marker>
+<marker id="ah_c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#3B6D11"/></marker>
+<marker id="ah_d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#993C1D"/></marker>
+<marker id="ah_e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#854F0B"/></marker>
+</defs>
+<rect width="1100" height="462" fill="#ffffff"/>
+<text x="28" y="124" font-size="17" font-weight="bold" fill="#555555">Before</text>
+<text x="28" y="354" font-size="17" font-weight="bold" fill="#555555">After</text>
+<text x="225.0" y="40" text-anchor="middle" font-size="17" font-weight="bold" fill="#222222">Master</text>
+<rect x="150" y="62" width="150" height="112" rx="6" fill="#E6F1FB" stroke="#185FA5" stroke-width="1.8"/>
+<text x="225.0" y="81" text-anchor="middle" font-size="15" font-family="Liberation Mono, Consolas, monospace" font-weight="bold" fill="#185FA5">a0</text>
+<line x1="150" y1="90" x2="300" y2="90" stroke="#185FA5" stroke-width="0.8" stroke-opacity="0.6"/>
+<text x="225.0" y="109" text-anchor="middle" font-size="15" font-family="Liberation Mono, Consolas, monospace" font-weight="bold" fill="#185FA5">a1</text>
+<line x1="150" y1="118" x2="300" y2="118" stroke="#185FA5" stroke-width="0.8" stroke-opacity="0.6"/>
+<text x="225.0" y="137" text-anchor="middle" font-size="15" font-family="Liberation Mono, Consolas, monospace" font-weight="bold" fill="#185FA5">a2</text>
+<line x1="150" y1="146" x2="300" y2="146" stroke="#185FA5" stroke-width="0.8" stroke-opacity="0.6"/>
+<text x="225.0" y="165" text-anchor="middle" font-size="15" font-family="Liberation Mono, Consolas, monospace" font-weight="bold" fill="#185FA5">a3</text>
+<rect x="150" y="292" width="150" height="112" rx="6" fill="#FAEEDA" stroke="#854F0B" stroke-width="1.8"/>
+<text x="225.0" y="311" text-anchor="middle" font-size="15" font-family="Liberation Mono, Consolas, monospace" font-weight="bold" fill="#854F0B">e0</text>
+<line x1="150" y1="320" x2="300" y2="320" stroke="#854F0B" stroke-width="0.8" stroke-opacity="0.6"/>
+<text x="225.0" y="339" text-anchor="middle" font-size="15" font-family="Liberation Mono, Consolas, monospace" font-weight="bold" fill="#854F0B">e1</text>
+<line x1="150" y1="348" x2="300" y2="348" stroke="#854F0B" stroke-width="0.8" stroke-opacity="0.6"/>
+<text x="225.0" y="367" text-anchor="middle" font-size="15" font-family="Liberation Mono, Consolas, monospace" font-weight="bold" fill="#854F0B">e2</text>
+<line x1="150" y1="376" x2="300" y2="376" stroke="#854F0B" stroke-width="0.8" stroke-opacity="0.6"/>
+<text x="225.0" y="395" text-anchor="middle" font-size="15" font-family="Liberation Mono, Consolas, monospace" font-weight="bold" fill="#854F0B">e3</text>
+<text x="410.0" y="40" text-anchor="middle" font-size="17" font-weight="bold" fill="#222222">Slave 0</text>
+<rect x="335" y="62" width="150" height="112" rx="6" fill="#EEEDFE" stroke="#534AB7" stroke-width="1.8"/>
+<text x="410.0" y="81" text-anchor="middle" font-size="15" font-family="Liberation Mono, Consolas, monospace" font-weight="bold" fill="#534AB7">b0</text>
+<line x1="335" y1="90" x2="485" y2="90" stroke="#534AB7" stroke-width="0.8" stroke-opacity="0.6"/>
+<text x="410.0" y="109" text-anchor="middle" font-size="15" font-family="Liberation Mono, Consolas, monospace" font-weight="bold" fill="#534AB7">b1</text>
+<line x1="335" y1="118" x2="485" y2="118" stroke="#534AB7" stroke-width="0.8" stroke-opacity="0.6"/>
+<text x="410.0" y="137" text-anchor="middle" font-size="15" font-family="Liberation Mono, Consolas, monospace" font-weight="bold" fill="#534AB7">b2</text>
+<line x1="335" y1="146" x2="485" y2="146" stroke="#534AB7" stroke-width="0.8" stroke-opacity="0.6"/>
+<text x="410.0" y="165" text-anchor="middle" font-size="15" font-family="Liberation Mono, Consolas, monospace" font-weight="bold" fill="#534AB7">b3</text>
+<rect x="335" y="292" width="150" height="112" rx="6" fill="#E6F1FB" stroke="#185FA5" stroke-width="1.8"/>
+<text x="410.0" y="311" text-anchor="middle" font-size="15" font-family="Liberation Mono, Consolas, monospace" font-weight="bold" fill="#185FA5">a0</text>
+<line x1="335" y1="320" x2="485" y2="320" stroke="#185FA5" stroke-width="0.8" stroke-opacity="0.6"/>
+<text x="410.0" y="339" text-anchor="middle" font-size="15" font-family="Liberation Mono, Consolas, monospace" font-weight="bold" fill="#185FA5">a1</text>
+<line x1="335" y1="348" x2="485" y2="348" stroke="#185FA5" stroke-width="0.8" stroke-opacity="0.6"/>
+<text x="410.0" y="367" text-anchor="middle" font-size="15" font-family="Liberation Mono, Consolas, monospace" font-weight="bold" fill="#185FA5">a2</text>
+<line x1="335" y1="376" x2="485" y2="376" stroke="#185FA5" stroke-width="0.8" stroke-opacity="0.6"/>
+<text x="410.0" y="395" text-anchor="middle" font-size="15" font-family="Liberation Mono, Consolas, monospace" font-weight="bold" fill="#185FA5">a3</text>
+<text x="595.0" y="40" text-anchor="middle" font-size="17" font-weight="bold" fill="#222222">Slave 1</text>
+<rect x="520" y="62" width="150" height="112" rx="6" fill="#EAF3DE" stroke="#3B6D11" stroke-width="1.8"/>
+<text x="595.0" y="81" text-anchor="middle" font-size="15" font-family="Liberation Mono, Consolas, monospace" font-weight="bold" fill="#3B6D11">c0</text>
+<line x1="520" y1="90" x2="670" y2="90" stroke="#3B6D11" stroke-width="0.8" stroke-opacity="0.6"/>
+<text x="595.0" y="109" text-anchor="middle" font-size="15" font-family="Liberation Mono, Consolas, monospace" font-weight="bold" fill="#3B6D11">c1</text>
+<line x1="520" y1="118" x2="670" y2="118" stroke="#3B6D11" stroke-width="0.8" stroke-opacity="0.6"/>
+<text x="595.0" y="137" text-anchor="middle" font-size="15" font-family="Liberation Mono, Consolas, monospace" font-weight="bold" fill="#3B6D11">c2</text>
+<line x1="520" y1="146" x2="670" y2="146" stroke="#3B6D11" stroke-width="0.8" stroke-opacity="0.6"/>
+<text x="595.0" y="165" text-anchor="middle" font-size="15" font-family="Liberation Mono, Consolas, monospace" font-weight="bold" fill="#3B6D11">c3</text>
+<rect x="520" y="292" width="150" height="112" rx="6" fill="#EEEDFE" stroke="#534AB7" stroke-width="1.8"/>
+<text x="595.0" y="311" text-anchor="middle" font-size="15" font-family="Liberation Mono, Consolas, monospace" font-weight="bold" fill="#534AB7">b0</text>
+<line x1="520" y1="320" x2="670" y2="320" stroke="#534AB7" stroke-width="0.8" stroke-opacity="0.6"/>
+<text x="595.0" y="339" text-anchor="middle" font-size="15" font-family="Liberation Mono, Consolas, monospace" font-weight="bold" fill="#534AB7">b1</text>
+<line x1="520" y1="348" x2="670" y2="348" stroke="#534AB7" stroke-width="0.8" stroke-opacity="0.6"/>
+<text x="595.0" y="367" text-anchor="middle" font-size="15" font-family="Liberation Mono, Consolas, monospace" font-weight="bold" fill="#534AB7">b2</text>
+<line x1="520" y1="376" x2="670" y2="376" stroke="#534AB7" stroke-width="0.8" stroke-opacity="0.6"/>
+<text x="595.0" y="395" text-anchor="middle" font-size="15" font-family="Liberation Mono, Consolas, monospace" font-weight="bold" fill="#534AB7">b3</text>
+<text x="780.0" y="40" text-anchor="middle" font-size="17" font-weight="bold" fill="#222222">Slave 2</text>
+<rect x="705" y="62" width="150" height="112" rx="6" fill="#FAECE7" stroke="#993C1D" stroke-width="1.8"/>
+<text x="780.0" y="81" text-anchor="middle" font-size="15" font-family="Liberation Mono, Consolas, monospace" font-weight="bold" fill="#993C1D">d0</text>
+<line x1="705" y1="90" x2="855" y2="90" stroke="#993C1D" stroke-width="0.8" stroke-opacity="0.6"/>
+<text x="780.0" y="109" text-anchor="middle" font-size="15" font-family="Liberation Mono, Consolas, monospace" font-weight="bold" fill="#993C1D">d1</text>
+<line x1="705" y1="118" x2="855" y2="118" stroke="#993C1D" stroke-width="0.8" stroke-opacity="0.6"/>
+<text x="780.0" y="137" text-anchor="middle" font-size="15" font-family="Liberation Mono, Consolas, monospace" font-weight="bold" fill="#993C1D">d2</text>
+<line x1="705" y1="146" x2="855" y2="146" stroke="#993C1D" stroke-width="0.8" stroke-opacity="0.6"/>
+<text x="780.0" y="165" text-anchor="middle" font-size="15" font-family="Liberation Mono, Consolas, monospace" font-weight="bold" fill="#993C1D">d3</text>
+<rect x="705" y="292" width="150" height="112" rx="6" fill="#EAF3DE" stroke="#3B6D11" stroke-width="1.8"/>
+<text x="780.0" y="311" text-anchor="middle" font-size="15" font-family="Liberation Mono, Consolas, monospace" font-weight="bold" fill="#3B6D11">c0</text>
+<line x1="705" y1="320" x2="855" y2="320" stroke="#3B6D11" stroke-width="0.8" stroke-opacity="0.6"/>
+<text x="780.0" y="339" text-anchor="middle" font-size="15" font-family="Liberation Mono, Consolas, monospace" font-weight="bold" fill="#3B6D11">c1</text>
+<line x1="705" y1="348" x2="855" y2="348" stroke="#3B6D11" stroke-width="0.8" stroke-opacity="0.6"/>
+<text x="780.0" y="367" text-anchor="middle" font-size="15" font-family="Liberation Mono, Consolas, monospace" font-weight="bold" fill="#3B6D11">c2</text>
+<line x1="705" y1="376" x2="855" y2="376" stroke="#3B6D11" stroke-width="0.8" stroke-opacity="0.6"/>
+<text x="780.0" y="395" text-anchor="middle" font-size="15" font-family="Liberation Mono, Consolas, monospace" font-weight="bold" fill="#3B6D11">c3</text>
+<text x="965.0" y="40" text-anchor="middle" font-size="17" font-weight="bold" fill="#222222">Slave 3</text>
+<rect x="890" y="62" width="150" height="112" rx="6" fill="#FAEEDA" stroke="#854F0B" stroke-width="1.8"/>
+<text x="965.0" y="81" text-anchor="middle" font-size="15" font-family="Liberation Mono, Consolas, monospace" font-weight="bold" fill="#854F0B">e0</text>
+<line x1="890" y1="90" x2="1040" y2="90" stroke="#854F0B" stroke-width="0.8" stroke-opacity="0.6"/>
+<text x="965.0" y="109" text-anchor="middle" font-size="15" font-family="Liberation Mono, Consolas, monospace" font-weight="bold" fill="#854F0B">e1</text>
+<line x1="890" y1="118" x2="1040" y2="118" stroke="#854F0B" stroke-width="0.8" stroke-opacity="0.6"/>
+<text x="965.0" y="137" text-anchor="middle" font-size="15" font-family="Liberation Mono, Consolas, monospace" font-weight="bold" fill="#854F0B">e2</text>
+<line x1="890" y1="146" x2="1040" y2="146" stroke="#854F0B" stroke-width="0.8" stroke-opacity="0.6"/>
+<text x="965.0" y="165" text-anchor="middle" font-size="15" font-family="Liberation Mono, Consolas, monospace" font-weight="bold" fill="#854F0B">e3</text>
+<rect x="890" y="292" width="150" height="112" rx="6" fill="#FAECE7" stroke="#993C1D" stroke-width="1.8"/>
+<text x="965.0" y="311" text-anchor="middle" font-size="15" font-family="Liberation Mono, Consolas, monospace" font-weight="bold" fill="#993C1D">d0</text>
+<line x1="890" y1="320" x2="1040" y2="320" stroke="#993C1D" stroke-width="0.8" stroke-opacity="0.6"/>
+<text x="965.0" y="339" text-anchor="middle" font-size="15" font-family="Liberation Mono, Consolas, monospace" font-weight="bold" fill="#993C1D">d1</text>
+<line x1="890" y1="348" x2="1040" y2="348" stroke="#993C1D" stroke-width="0.8" stroke-opacity="0.6"/>
+<text x="965.0" y="367" text-anchor="middle" font-size="15" font-family="Liberation Mono, Consolas, monospace" font-weight="bold" fill="#993C1D">d2</text>
+<line x1="890" y1="376" x2="1040" y2="376" stroke="#993C1D" stroke-width="0.8" stroke-opacity="0.6"/>
+<text x="965.0" y="395" text-anchor="middle" font-size="15" font-family="Liberation Mono, Consolas, monospace" font-weight="bold" fill="#993C1D">d3</text>
+<line x1="225.0" y1="180" x2="410.0" y2="284" stroke="#185FA5" stroke-width="2.4" marker-end="url(#ah_a)"/>
+<line x1="410.0" y1="180" x2="595.0" y2="284" stroke="#534AB7" stroke-width="2.4" marker-end="url(#ah_b)"/>
+<line x1="595.0" y1="180" x2="780.0" y2="284" stroke="#3B6D11" stroke-width="2.4" marker-end="url(#ah_c)"/>
+<line x1="780.0" y1="180" x2="965.0" y2="284" stroke="#993C1D" stroke-width="2.4" marker-end="url(#ah_d)"/>
+<path d="M1044 118 H1080 V442 H225.0 V412" fill="none" stroke="#854F0B" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#ah_e)"/>
+</svg>

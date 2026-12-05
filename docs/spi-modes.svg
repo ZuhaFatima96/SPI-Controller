@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="440" viewBox="0 24 680 440" font-family="Liberation Sans, Arial, sans-serif">
+  <rect width="680" height="466" fill="#ffffff"/>
+
+  <!-- cs_n -->
+  <text x="40" y="65" font-size="14" font-weight="bold" fill="#222222">cs_n</text>
+  <path d="M170 50 H200 V70 H620 V50 H640" fill="none" stroke="#222222" stroke-width="1.6"/>
+
+  <!-- mode 0 -->
+  <text x="40" y="111" font-size="14" font-weight="bold" fill="#222222">sclk, mode 0</text>
+  <text x="40" y="128" font-size="12" fill="#555555">cpol = 0, cpha = 0</text>
+  <path d="M170 125 H240 V105 H290 V125 H340 V105 H390 V125 H440 V105 H490 V125 H540 V105 H590 V125 H640" fill="none" stroke="#222222" stroke-width="1.6"/>
+  <g fill="#D85A30"><circle cx="240" cy="115" r="4"/><circle cx="340" cy="115" r="4"/><circle cx="440" cy="115" r="4"/><circle cx="540" cy="115" r="4"/></g>
+
+  <!-- mode 1 -->
+  <text x="40" y="161" font-size="14" font-weight="bold" fill="#222222">sclk, mode 1</text>
+  <text x="40" y="178" font-size="12" fill="#555555">cpol = 0, cpha = 1</text>
+  <path d="M170 175 H240 V155 H290 V175 H340 V155 H390 V175 H440 V155 H490 V175 H540 V155 H590 V175 H640" fill="none" stroke="#222222" stroke-width="1.6"/>
+  <g fill="#D85A30"><circle cx="290" cy="165" r="4"/><circle cx="390" cy="165" r="4"/><circle cx="490" cy="165" r="4"/><circle cx="590" cy="165" r="4"/></g>
+
+  <!-- mode 2 -->
+  <text x="40" y="211" font-size="14" font-weight="bold" fill="#222222">sclk, mode 2</text>
+  <text x="40" y="228" font-size="12" fill="#555555">cpol = 1, cpha = 0</text>
+  <path d="M170 205 H240 V225 H290 V205 H340 V225 H390 V205 H440 V225 H490 V205 H540 V225 H590 V205 H640" fill="none" stroke="#222222" stroke-width="1.6"/>
+  <g fill="#D85A30"><circle cx="240" cy="215" r="4"/><circle cx="340" cy="215" r="4"/><circle cx="440" cy="215" r="4"/><circle cx="540" cy="215" r="4"/></g>
+
+  <!-- mode 3 -->
+  <text x="40" y="261" font-size="14" font-weight="bold" fill="#222222">sclk, mode 3</text>
+  <text x="40" y="278" font-size="12" fill="#555555">cpol = 1, cpha = 1</text>
+  <path d="M170 255 H240 V275 H290 V255 H340 V275 H390 V255 H440 V275 H490 V255 H540 V275 H590 V255 H640" fill="none" stroke="#222222" stroke-width="1.6"/>
+  <g fill="#D85A30"><circle cx="290" cy="265" r="4"/><circle cx="390" cy="265" r="4"/><circle cx="490" cy="265" r="4"/><circle cx="590" cy="265" r="4"/></g>
+
+  <!-- data, cpha = 0 -->
+  <text x="40" y="321" font-size="14" font-weight="bold" fill="#222222">mosi / miso</text>
+  <text x="40" y="338" font-size="12" fill="#555555">modes 0 and 2</text>
+  <g fill="#EEEDFE" stroke="#534AB7" stroke-width="0.8">
+    <rect x="202" y="313" width="86" height="24" rx="4"/>
+    <rect x="292" y="313" width="96" height="24" rx="4"/>
+    <rect x="392" y="313" width="96" height="24" rx="4"/>
+    <rect x="492" y="313" width="96" height="24" rx="4"/>
+  </g>
+  <g font-size="12" fill="#3C3489" text-anchor="middle">
+    <text x="245" y="329">b3 (MSB)</text><text x="340" y="329">b2</text><text x="440" y="329">b1</text><text x="540" y="329">b0 (LSB)</text>
+  </g>
+  <g fill="#D85A30"><circle cx="240" cy="313" r="3.5"/><circle cx="340" cy="313" r="3.5"/><circle cx="440" cy="313" r="3.5"/><circle cx="540" cy="313" r="3.5"/></g>
+
+  <!-- data, cpha = 1 -->
+  <text x="40" y="371" font-size="14" font-weight="bold" fill="#222222">mosi / miso</text>
+  <text x="40" y="388" font-size="12" fill="#555555">modes 1 and 3</text>
+  <g fill="#EEEDFE" stroke="#534AB7" stroke-width="0.8">
+    <rect x="202" y="363" width="136" height="24" rx="4"/>
+    <rect x="342" y="363" width="96" height="24" rx="4"/>
+    <rect x="442" y="363" width="96" height="24" rx="4"/>
+    <rect x="542" y="363" width="76" height="24" rx="4"/>
+  </g>
+  <g font-size="12" fill="#3C3489" text-anchor="middle">
+    <text x="270" y="379">b3 (MSB)</text><text x="390" y="379">b2</text><text x="490" y="379">b1</text><text x="580" y="379">b0 (LSB)</text>
+  </g>
+  <g fill="#D85A30"><circle cx="290" cy="363" r="3.5"/><circle cx="390" cy="363" r="3.5"/><circle cx="490" cy="363" r="3.5"/><circle cx="590" cy="363" r="3.5"/></g>
+
+  <!-- legend -->
+  <circle cx="176" cy="420" r="4" fill="#D85A30"/>
+  <text x="188" y="424" font-size="12" fill="#555555">Read edge: the bit is sampled here. Data changes on the other edge.</text>
+  <text x="170" y="446" font-size="12" fill="#555555">4-bit frame shown for clarity; the design supports 8, 16 and 32 bits.</text>
+</svg>
