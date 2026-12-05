@@ -9,8 +9,6 @@ All four SPI modes · 8, 16 or 32-bit frames · adjustable SCLK · self-checking
 
 ![HDL](https://img.shields.io/badge/HDL-Verilog-1f6feb?style=for-the-badge)
 ![Vivado](https://img.shields.io/badge/Vivado-XSim-f0883e?style=for-the-badge)
-![Icarus Verilog](https://img.shields.io/badge/Icarus_Verilog-12-8957e5?style=for-the-badge)
-![Regression](https://img.shields.io/badge/regression-12%2F12_passing-2ea44f?style=for-the-badge)
 
 [Features](#-features) · [Architecture](#-architecture) · [Parameters](#-parameters-and-spi-modes) · [How it works](#-how-it-works) · [Verification](#-verification) · [RAM demo](#-ram-exchange-demo) · [Run it](#-run-it-yourself)
 
